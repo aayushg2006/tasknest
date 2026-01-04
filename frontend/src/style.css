@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* In Tailwind v4, you can add your custom global styles like this */
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
